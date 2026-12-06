@@ -49,7 +49,7 @@ twitch_embed: >
         document.getElementById("yt-frame").src = "https://www.youtube.com/embed/" + id;
         document.getElementById("yt-label").textContent = live ? "🔴 Live now" : "Latest video";
         document.getElementById("yt-box").style.display = "block";
-      } catch (e) {}
+      } catch (e) { console.error("yt embed:", e); }
     })();
     </script>
 

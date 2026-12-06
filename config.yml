@@ -31,7 +31,7 @@ tagline: >-
 twitch_embed: >
     <div class="youtube-embed" style="margin-top:1em;text-align:center;">
         <iframe
-          src="https://www.youtube.com/embed/live_stream?channel=YOUR_CHANNEL_ID"
+          src="https://www.youtube.com/embed/live_stream?channel=UC9M9CLeTPA0XscJcQfOYDeA"
           height="300"
           width="100%"
           allowfullscreen

@@ -29,13 +29,14 @@ tagline: >-
     VTuber, ramen chef, and fire hazard for your mind. The broth is boiling. All that's left is for you to join the other Embers!
           
 twitch_embed: >
-    <div class="twitch-embed" style="margin-top:1em;text-align:center;">
+    <div class="youtube-embed" style="margin-top:1em;text-align:center;">
         <iframe
-          src="https://player.twitch.tv/?channel=ramenferno&parent=www.ramenferno.com"
+          src="https://www.youtube.com/embed/live_stream?channel=YOUR_CHANNEL_ID"
           height="300"
           width="100%"
           allowfullscreen
-          style="border-radius:12px;max-width:600px;">
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          style="border-radius:12px;max-width:600px;border:0;">
         </iframe>
     </div>
 

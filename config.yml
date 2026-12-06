@@ -29,9 +29,10 @@ tagline: >-
     VTuber, ramen chef, and fire hazard for your mind. The broth is boiling. All that's left is for you to join the other Embers!
           
 twitch_embed: >
-    <div class="youtube-embed" style="margin-top:1em;text-align:center;">
+    <div class="youtube-embed" id="yt-box" style="display:none;margin-top:1em;text-align:center;">
+        <div id="yt-label" style="margin-bottom:0.5em;font-weight:600;"></div>
         <iframe
-          src="https://www.youtube.com/embed/live_stream?channel=UC9M9CLeTPA0XscJcQfOYDeA"
+          id="yt-frame"
           height="300"
           width="100%"
           allowfullscreen
@@ -39,6 +40,18 @@ twitch_embed: >
           style="border-radius:12px;max-width:600px;border:0;">
         </iframe>
     </div>
+    <script>
+    (async () => {
+      try {
+        const r = await fetch("yt-live.ramenferno.workers.dev");
+        const { id, live } = await r.json();
+        if (!id) return;
+        document.getElementById("yt-frame").src = "https://www.youtube.com/embed/" + id;
+        document.getElementById("yt-label").textContent = live ? "🔴 Live now" : "Latest video";
+        document.getElementById("yt-box").style.display = "block";
+      } catch (e) {}
+    })();
+    </script>
 
 # List of links
 # icon: Use Font Awesome icons (https://fontawesome.com/search?o=r&m=free)

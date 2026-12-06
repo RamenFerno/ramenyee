@@ -36,7 +36,7 @@ twitch_embed: >
           height="300"
           width="100%"
           allowfullscreen
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allow="autoplay; encrypted-media; picture-in-picture"
           style="border-radius:12px;max-width:600px;border:0;">
         </iframe>
     </div>
@@ -45,8 +45,8 @@ twitch_embed: >
         .then(r => r.json())
         .then(d => {
           if (!d.id) return;
-          document.getElementById('yt-frame').src = 'https://www.youtube.com/embed/' + d.id;
-          document.getElementById('yt-label').textContent = d.live ? '🔴 Live now' : 'Latest video';
+          document.getElementById('yt-frame').src = 'https://www.youtube.com/embed/' + d.id + (d.live ? '?autoplay=1&mute=1' : '');
+          document.getElementById('yt-label').textContent = d.live ? 'Live now!' : 'Latest video!';
           document.getElementById('yt-box').style.display = 'block';
           this.remove();
         })

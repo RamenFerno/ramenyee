@@ -26,7 +26,7 @@ name: "RamenFerno🍜🔥"
 
 # Tagline section text
 tagline: >-
-    VTuber, ramen chef, and fire hazard for your mind. The broth is boiling. All that's left is for you to join the other Embers!
+    I'm Ferno, formerly a ramen chef and now a VTuber. I love indie games and creators! The broth is boiling, all that's left is for you to join the other Embers!
           
 twitch_embed: >
     <div class="youtube-embed" id="yt-box" style="display:none;margin-top:1em;text-align:center;">
@@ -147,9 +147,15 @@ footer: |
         </p><br>
 
         <p>
+            <h3><a href="https://www.dafont.com/gustavo-paz.d5244" target="_blank"><u><b>Gustavo Paz</b></u></a></h3>
+            <a href="https://www.dafont.com/anita-semi-square.font" target="_blank">Anita Semi-square</a>
+            (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>)
+        </p><br>
+
+        <p>
             <h3><a href="https://commons.wikimedia.org/wiki/User:Shisma" target="_blank"><u><b>Shisma</b></u></a></h3>
             <a href="https://commons.wikimedia.org/wiki/File:Japanese_Wave_Pattern.svg" target="_blank">Japanese Wave Pattern</a>
-            (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">License</a>)
+            (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>)
         </p><br>
 
         <h2><b>Music</b></h2>
